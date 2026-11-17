@@ -1,6 +1,12 @@
+import { Routes, Route, Outlet, NavLink } from 'react-router'
 import logo from './assets/logo.svg'
 
-function App() {
+import NotFound from './pages/404'
+import Home from './pages/Home'
+import Projects from './pages/Projects'
+import Contact from './pages/Contact'
+
+function Layout() {
   return (
     <>
       <div className={"container"}>
@@ -11,13 +17,30 @@ function App() {
           </div>
 
           <nav className={"nav-container"}>
-            <a href="#home">Home</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
+            <NavLink to="/">Home</NavLink>
+            <NavLink to="/projects">Projects</NavLink>
+            <NavLink to="/contact">Contact</NavLink>
           </nav>
         </header>
+        <main>
+          <Outlet />
+        </main>
       </div>
     </>
+  )
+}
+
+function App() {
+  return (
+    <Routes>
+      <Route element={<Layout />}>
+        <Route path="/" element={<Home />} />
+        <Route path="/projects" element={<Projects />} />
+        <Route path="/contact" element={<Contact />} />
+
+        <Route path="*" element={<NotFound />} />
+      </Route>
+    </Routes>
   )
 }
 
