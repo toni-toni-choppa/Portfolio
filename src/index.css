@@ -46,3 +46,8 @@ header {
     outline: none;
     text-decoration: underline;
 }
+
+footer {
+    padding: 12px;
+    background-color: var(--gray-100);
+}

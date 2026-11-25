@@ -25,6 +25,9 @@ function Layout() {
         <main>
           <Outlet />
         </main>
+        <footer>
+          <small>&copy; 2026 Nexel.Dev</small>
+        </footer>
       </div>
     </>
   )
