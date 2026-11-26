@@ -5,13 +5,25 @@
 }
 
 header {
-    padding: 12px;
+    position: absolute;
+    width: 100%;
+    background-color: #FFFFFFDD;
+    backdrop-filter: blur(8px);
+}
+
+.headerOnScroll {
+    border-bottom: 1px solid var(--gray-200);
+}
+
+.headerContainer {
+    padding: 12px 0;
     display: flex;
     justify-content: space-between;
     align-items: center;
     width: 100%;
+    max-width: 1300px;
+    margin-inline: auto;
     height: 56px;
-    scroll-snap-type: y mandatory;
 }
 
 .logo-container {
@@ -50,9 +62,23 @@ header {
 
 .content {
     overflow: auto;
+    padding-top: 56px; /* to account for the fixed header */
 }
 
 footer {
     padding: 12px;
     background-color: var(--gray-100);
+}
+
+.footer-content {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+p {
+    line-height: 1.5;
+}
+
+h3 {
+    line-height: 1.5;
 }

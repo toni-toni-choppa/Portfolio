@@ -54,7 +54,10 @@ export default function Home() {
               An open source multimedia encoder application built in C++. Implimenting various encoding algorithms for audio and video files.
             </DisplayCard.Description>
 
-            <Button variant="primary" label="View Project" onClick={() => navigate('/projects')}/>
+            <div className={styles.displayCardActions}>
+              <Button variant="primary" label="View Project" onClick={() => navigate('/projects')}/>
+              <Button variant="secondary" label="View on GitHub" onClick={() => window.open('https://github.com/toni-toni-choppa', '_blank')}/>
+            </div>
           </DisplayCard>
           <DisplayCard>
             <DisplayCard.Banner>
@@ -80,7 +83,10 @@ export default function Home() {
               A reusable UI Kit built with TypeScript, providing a set of pre-designed components for rapid development of web applications.
             </DisplayCard.Description>
 
-            <Button variant="primary" label="View Project" onClick={() => navigate('/projects')}/>
+            <div className={styles.displayCardActions}>
+              <Button variant="primary" label="View Project" onClick={() => navigate('/projects')}/>
+              <Button variant="secondary" label="View on GitHub" onClick={() => window.open('https://github.com/toni-toni-choppa', '_blank')}/>
+            </div>
           </DisplayCard>
         </div>
       </div>
