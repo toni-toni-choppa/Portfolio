@@ -11,6 +11,7 @@ header {
     align-items: center;
     width: 100%;
     height: 56px;
+    scroll-snap-type: y mandatory;
 }
 
 .logo-container {
@@ -45,6 +46,10 @@ header {
 .nav-container a:focus-visible {
     outline: none;
     text-decoration: underline;
+}
+
+.content {
+    overflow: auto;
 }
 
 footer {

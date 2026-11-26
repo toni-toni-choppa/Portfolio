@@ -22,12 +22,14 @@ function Layout() {
             <NavLink to="/contact">Contact</NavLink>
           </nav>
         </header>
-        <main>
-          <Outlet />
-        </main>
-        <footer>
-          <small>&copy; 2026 Nexel.Dev</small>
-        </footer>
+        <div className="content">
+          <main>
+            <Outlet />
+          </main>
+          <footer>
+            <small>&copy; 2026 Nexel.Dev</small>
+          </footer>
+        </div>
       </div>
     </>
   )

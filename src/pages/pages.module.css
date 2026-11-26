@@ -68,3 +68,19 @@
 .sectionHeading a {
     color: var(--gray-950);
 }
+
+.displayCardBanner {
+    width: fill-available;
+    aspect-ratio: 16 / 9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--gray-200);
+    border-radius: 8px;
+}
+
+.projectSection {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}

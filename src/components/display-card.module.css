@@ -1,0 +1,46 @@
+.displayCard {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background-color: var(--gray-100);
+    padding: 16px;
+    border-radius: 16px;
+    width: 50%;
+}
+
+.displayCardTitleContainer {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.displayCardTitleText {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.displayCardTag {
+    background-color: var(--gray-200);
+    border-radius: 4px;
+    padding: 4px 8px;
+    display: inline-block;
+    font-size: 12px;
+    width: fit-content;
+}
+
+.displayCardIcon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.displayCardDescription {
+    color: var(--gray-800);
+}
+
+.displayCard button {
+    width: fit-content;
+}

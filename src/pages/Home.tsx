@@ -1,6 +1,7 @@
 import styles from './pages.module.css'
 import { Button } from 'ui-kit-react'
 import { useNavigate, Link } from 'react-router'
+import { DisplayCard } from '../components/display-card'
 
 export default function Home() {
   const navigate = useNavigate()
@@ -28,6 +29,60 @@ export default function Home() {
           <Link to="/projects">View All</Link>
         </div>
 
+        <div className={styles.projectSection}>
+          <DisplayCard>
+            <DisplayCard.Banner>
+              <div className={styles.displayCardBanner}>
+              </div>
+            </DisplayCard.Banner>
+            <DisplayCard.TitleContainer>
+              <DisplayCard.Icon>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="2"/>
+                </svg>
+              </DisplayCard.Icon>
+              <DisplayCard.TitleText>
+                <DisplayCard.Title>
+                  Encoder App
+                </DisplayCard.Title>
+                <DisplayCard.Tag>
+                  C++
+                </DisplayCard.Tag>
+              </DisplayCard.TitleText>
+            </DisplayCard.TitleContainer>
+            <DisplayCard.Description>
+              An open source multimedia encoder application built in C++. Implimenting various encoding algorithms for audio and video files.
+            </DisplayCard.Description>
+
+            <Button variant="primary" label="View Project" onClick={() => navigate('/projects')}/>
+          </DisplayCard>
+          <DisplayCard>
+            <DisplayCard.Banner>
+              <div className={styles.displayCardBanner}>
+              </div>
+            </DisplayCard.Banner>
+            <DisplayCard.TitleContainer>
+              <DisplayCard.Icon>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="2"/>
+                </svg>
+              </DisplayCard.Icon>
+              <DisplayCard.TitleText>
+                <DisplayCard.Title>
+                  UI Kit
+                </DisplayCard.Title>
+                <DisplayCard.Tag>
+                  TypeScript
+                </DisplayCard.Tag>
+              </DisplayCard.TitleText>
+            </DisplayCard.TitleContainer>
+            <DisplayCard.Description>
+              A reusable UI Kit built with TypeScript, providing a set of pre-designed components for rapid development of web applications.
+            </DisplayCard.Description>
+
+            <Button variant="primary" label="View Project" onClick={() => navigate('/projects')}/>
+          </DisplayCard>
+        </div>
       </div>
     </>
   )
