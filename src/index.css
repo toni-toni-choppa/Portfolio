@@ -82,3 +82,34 @@ p {
 h3 {
     line-height: 1.5;
 }
+
+@media (max-width: 768px) {
+    header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+
+        padding-top: env(safe-area-inset-top);
+    }
+
+    .content {
+        padding-top: 0;
+    }
+
+    .headerContainer {
+        padding: 8px 12px;
+    }
+
+    .logo-container small {
+        display: none;
+    }
+
+    .nav-container {
+        display: none;
+        flex-direction: column;
+    }
+
+    footer {
+        padding-bottom: calc(45px + env(safe-area-inset-bottom));
+    }
+}

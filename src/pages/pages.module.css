@@ -89,3 +89,43 @@
     flex-direction: row;
     gap: 16px;
 }
+
+@media (max-width: 768px) {
+    .heroContainer, .headerContainer {
+        padding: 32px;
+    }
+
+    .heroText {
+        gap: 4px;
+    }
+
+    .heroText h1 {
+        font-size: 2rem;
+    }
+
+    .section {
+        margin-top: 16px;
+        padding: 16px;
+    }
+
+    .heroActions {
+        flex-direction: column;
+        width: 100%;
+        padding: 0;
+    }
+
+    .heroActions button {
+        width: fill-available;
+    }
+    .displayCardActions {
+        flex-direction: column;
+    }
+
+    .projectSection {
+        flex-direction: column;
+    }
+
+    main {
+        height: auto;
+    }
+}

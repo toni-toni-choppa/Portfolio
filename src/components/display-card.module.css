@@ -40,3 +40,9 @@
 .displayCardDescription {
     color: var(--gray-800);
 }
+
+@media (max-width: 768px) {
+    .displayCard {
+        width: 100%;
+    }
+}
